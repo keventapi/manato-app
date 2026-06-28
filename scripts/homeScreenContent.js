@@ -1,5 +1,5 @@
 import * as Linkedom from 'linkedom';
-import { GetImageFromUrl } from '@/scripts/dataCacheHandler';
+import { GetImageFromUrl } from './dataCacheHanlder';
 
 export async function HomeScreenContent() {
   const Url = "https://www.manganato.gg/";
